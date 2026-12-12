@@ -1,0 +1,16 @@
+The goals of this repository is to create a historical and literature review of the topic of "Peripheral Arterial Heart".
+
+I used 3 models to generate 3 reviews:
+
+PAD_Gemini.md
+PAD_GPT.md
+PAD_perplexity.md
+
+Please fuse/combine these three reviews into
+one document called "Peripheral_Arterial_Heart.md".
+
+The goal is to get one complete - but at the same time
+concise and clear version.
+
+Start with execute summary.
+End with the list of literature.

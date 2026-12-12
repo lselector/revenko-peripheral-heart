@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a1c1c"/>
+    </marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a4f8b"/>
+    </marker>
+  </defs>
+  <rect width="900" height="390" fill="#ffffff"/>
+
+  <!-- Row 1: mainstream view -->
+  <text x="30" y="36" font-size="17" font-weight="bold" fill="#7a1f1f">A. Mainstream view: the elastic artery (Windkessel)</text>
+  <path d="M115,137 C70,106 93,76 115,99 C137,76 160,106 115,137 Z" fill="#c62828"/>
+  <text x="115" y="160" font-size="12" text-anchor="middle" fill="#333">heart</text>
+  <path d="M150,88 L190,88 C220,88 235,72 265,72 C295,72 310,88 345,88 L800,88
+           L800,132 L345,132 C310,132 295,148 265,148 C235,148 220,132 190,132 L150,132 Z"
+        fill="#f8d4d4" stroke="#a33" stroke-width="2"/>
+  <line x1="265" y1="70" x2="265" y2="52" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="265" y1="150" x2="265" y2="168" stroke="#333" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="285" y="58" font-size="12" fill="#333">wall stretches in systole, recoils in diastole</text>
+  <line x1="380" y1="110" x2="470" y2="110" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="510" y1="110" x2="600" y2="110" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="640" y1="110" x2="730" y2="110" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <text x="560" y="160" font-size="13" text-anchor="middle" fill="#333">Smooth muscle only sets tone. All pumping energy comes from the heart;</text>
+  <text x="560" y="177" font-size="13" text-anchor="middle" fill="#333">the wall stores it and gives it back. Status: established physiology.</text>
+
+  <!-- Row 2: Yanovsky's hypothesis -->
+  <text x="30" y="222" font-size="17" font-weight="bold" fill="#7a1f1f">B. Yanovsky's hypothesis: the peripheral arterial heart</text>
+  <path d="M115,317 C70,286 93,256 115,279 C137,256 160,286 115,317 Z" fill="#c62828"/>
+  <text x="115" y="340" font-size="12" text-anchor="middle" fill="#333">heart</text>
+  <path d="M150,268 L430,268 C470,268 485,281 515,281 C545,281 565,261 600,261 C640,261 660,268 700,268 L800,268
+           L800,312 L700,312 C660,312 640,319 600,319 C565,319 545,299 515,299 C485,299 470,312 430,312 L150,312 Z"
+        fill="#f8d4d4" stroke="#a33" stroke-width="2"/>
+  <ellipse cx="500" cy="290" rx="5" ry="14" fill="none" stroke="#8a1c1c" stroke-width="2.5"/>
+  <ellipse cx="515" cy="290" rx="5" ry="10" fill="none" stroke="#8a1c1c" stroke-width="2.5"/>
+  <ellipse cx="530" cy="290" rx="5" ry="13" fill="none" stroke="#8a1c1c" stroke-width="2.5"/>
+  <line x1="465" y1="252" x2="575" y2="252" stroke="#8a1c1c" stroke-width="2" marker-end="url(#ahr)"/>
+  <text x="430" y="243" font-size="12" fill="#8a1c1c">muscle squeeze travels outward</text>
+  <line x1="200" y1="290" x2="290" y2="290" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="320" y1="290" x2="410" y2="290" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="560" y1="290" x2="650" y2="290" stroke="#1a4f8b" stroke-width="5" marker-end="url(#ahb)"/>
+  <line x1="680" y1="290" x2="770" y2="290" stroke="#1a4f8b" stroke-width="5" marker-end="url(#ahb)"/>
+  <text x="560" y="342" font-size="13" text-anchor="middle" fill="#333">Pulse stretches the wall; smooth muscle then contracts in a wave that adds</text>
+  <text x="560" y="359" font-size="13" text-anchor="middle" fill="#333">its own push toward the tissues. Status: not demonstrated in humans.</text>
+
+  <!-- tissues -->
+  <g stroke="#a33" stroke-width="1.5" fill="none">
+    <path d="M800,110 C820,95 835,95 850,85 M800,110 C820,110 835,112 860,110 M800,110 C820,125 835,128 850,138"/>
+    <path d="M800,290 C820,275 835,275 850,265 M800,290 C820,290 835,292 860,290 M800,290 C820,305 835,308 850,318"/>
+  </g>
+  <text x="845" y="160" font-size="12" text-anchor="middle" fill="#333">tissues</text>
+  <text x="845" y="340" font-size="12" text-anchor="middle" fill="#333">tissues</text>
+  <line x1="30" y1="198" x2="870" y2="198" stroke="#ccc" stroke-width="1"/>
+</svg>
