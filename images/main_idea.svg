@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" font-family="Georgia, 'Times New Roman', serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="Georgia, 'Times New Roman', serif">
   <defs>
     <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
     </marker>
-    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#8a1c1c"/>
+    <marker id="ahy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a6d00"/>
     </marker>
     <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#1a4f8b"/>
     </marker>
   </defs>
-  <rect width="900" height="390" fill="#ffffff"/>
+  <rect width="900" height="450" fill="#ffffff"/>
 
-  <!-- Row 1: mainstream view -->
+  <!-- Row A: mainstream view -->
   <text x="30" y="36" font-size="17" font-weight="bold" fill="#7a1f1f">A. Mainstream view: the elastic artery (Windkessel)</text>
   <path d="M115,137 C70,106 93,76 115,99 C137,76 160,106 115,137 Z" fill="#c62828"/>
   <text x="115" y="160" font-size="12" text-anchor="middle" fill="#333">heart</text>
@@ -27,32 +27,52 @@
   <line x1="640" y1="110" x2="730" y2="110" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
   <text x="560" y="160" font-size="13" text-anchor="middle" fill="#333">Smooth muscle only sets tone. All pumping energy comes from the heart;</text>
   <text x="560" y="177" font-size="13" text-anchor="middle" fill="#333">the wall stores it and gives it back. Status: established physiology.</text>
+  <line x1="30" y1="195" x2="870" y2="195" stroke="#ccc" stroke-width="1"/>
 
-  <!-- Row 2: Yanovsky's hypothesis -->
-  <text x="30" y="222" font-size="17" font-weight="bold" fill="#7a1f1f">B. Yanovsky's hypothesis: the peripheral arterial heart</text>
-  <path d="M115,317 C70,286 93,256 115,279 C137,256 160,286 115,317 Z" fill="#c62828"/>
-  <text x="115" y="340" font-size="12" text-anchor="middle" fill="#333">heart</text>
-  <path d="M150,268 L430,268 C470,268 485,281 515,281 C545,281 565,261 600,261 C640,261 660,268 700,268 L800,268
-           L800,312 L700,312 C660,312 640,319 600,319 C565,319 545,299 515,299 C485,299 470,312 430,312 L150,312 Z"
-        fill="#f8d4d4" stroke="#a33" stroke-width="2"/>
-  <ellipse cx="500" cy="290" rx="5" ry="14" fill="none" stroke="#8a1c1c" stroke-width="2.5"/>
-  <ellipse cx="515" cy="290" rx="5" ry="10" fill="none" stroke="#8a1c1c" stroke-width="2.5"/>
-  <ellipse cx="530" cy="290" rx="5" ry="13" fill="none" stroke="#8a1c1c" stroke-width="2.5"/>
-  <line x1="465" y1="252" x2="575" y2="252" stroke="#8a1c1c" stroke-width="2" marker-end="url(#ahr)"/>
-  <text x="430" y="243" font-size="12" fill="#8a1c1c">muscle squeeze travels outward</text>
-  <line x1="200" y1="290" x2="290" y2="290" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
-  <line x1="320" y1="290" x2="410" y2="290" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
-  <line x1="560" y1="290" x2="650" y2="290" stroke="#1a4f8b" stroke-width="5" marker-end="url(#ahb)"/>
-  <line x1="680" y1="290" x2="770" y2="290" stroke="#1a4f8b" stroke-width="5" marker-end="url(#ahb)"/>
-  <text x="560" y="342" font-size="13" text-anchor="middle" fill="#333">Pulse stretches the wall; smooth muscle then contracts in a wave that adds</text>
-  <text x="560" y="359" font-size="13" text-anchor="middle" fill="#333">its own push toward the tissues. Status: not demonstrated in humans.</text>
+  <!-- Row B: peripheral heart, refined -->
+  <text x="30" y="220" font-size="17" font-weight="bold" fill="#7a1f1f">B. Peripheral heart (Yanovsky; refined by Revenko)</text>
+  <rect x="480" y="242" width="350" height="118" rx="6" fill="#fff1c1" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="655" y="237" font-size="12.5" text-anchor="middle" fill="#8a6d00">region of active pulsations</text>
+  <path d="M115,325 C70,294 93,264 115,287 C137,264 160,294 115,325 Z" fill="#c62828"/>
+  <text x="115" y="348" font-size="12" text-anchor="middle" fill="#333">heart</text>
+  <!-- trunk: large artery, passive -->
+  <line x1="150" y1="300" x2="565" y2="300" stroke="#a33" stroke-width="44"/>
+  <line x1="150" y1="300" x2="567" y2="300" stroke="#f8d4d4" stroke-width="40"/>
+  <!-- small distal arteries -->
+  <g fill="none" stroke-linecap="butt">
+    <path d="M555,300 C585,300 595,262 625,262 L800,262" stroke="#a33" stroke-width="16"/>
+    <path d="M555,300 L800,300" stroke="#a33" stroke-width="16"/>
+    <path d="M555,300 C585,300 595,338 625,338 L800,338" stroke="#a33" stroke-width="16"/>
+    <path d="M555,300 C585,300 595,262 625,262 L800,262" stroke="#f8d4d4" stroke-width="12"/>
+    <path d="M555,300 L800,300" stroke="#f8d4d4" stroke-width="12"/>
+    <path d="M555,300 C585,300 595,338 625,338 L800,338" stroke="#f8d4d4" stroke-width="12"/>
+  </g>
+  <line x1="545" y1="282" x2="545" y2="318" stroke="#f8d4d4" stroke-width="22"/>
+  <!-- smooth muscle squeezes in the small arteries -->
+  <g fill="none" stroke="#8a1c1c" stroke-width="2.2">
+    <ellipse cx="680" cy="262" rx="3" ry="8"/><ellipse cx="690" cy="262" rx="3" ry="6"/>
+    <ellipse cx="680" cy="300" rx="3" ry="8"/><ellipse cx="690" cy="300" rx="3" ry="6"/>
+    <ellipse cx="680" cy="338" rx="3" ry="8"/><ellipse cx="690" cy="338" rx="3" ry="6"/>
+  </g>
+  <line x1="210" y1="300" x2="300" y2="300" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="340" y1="300" x2="430" y2="300" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="715" y1="262" x2="775" y2="262" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="715" y1="300" x2="775" y2="300" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <line x1="715" y1="338" x2="775" y2="338" stroke="#1a4f8b" stroke-width="3" marker-end="url(#ahb)"/>
+  <text x="300" y="338" font-size="12" text-anchor="middle" fill="#333">large artery: passive at normal pressure</text>
+  <!-- movable boundary -->
+  <line x1="410" y1="378" x2="550" y2="378" stroke="#8a6d00" stroke-width="2" marker-start="url(#ahy)" marker-end="url(#ahy)"/>
+  <text x="480" y="396" font-size="12" text-anchor="middle" fill="#8a6d00">boundary moves toward the heart as pressure falls</text>
+  <text x="560" y="420" font-size="13" text-anchor="middle" fill="#333">Small distal arteries constrict with each pulse and add a push. Status: active mode shown in rat</text>
+  <text x="560" y="437" font-size="13" text-anchor="middle" fill="#333">arteries at low pressure; propulsion by small arteries in humans not yet measured.</text>
 
   <!-- tissues -->
   <g stroke="#a33" stroke-width="1.5" fill="none">
     <path d="M800,110 C820,95 835,95 850,85 M800,110 C820,110 835,112 860,110 M800,110 C820,125 835,128 850,138"/>
-    <path d="M800,290 C820,275 835,275 850,265 M800,290 C820,290 835,292 860,290 M800,290 C820,305 835,308 850,318"/>
+    <path d="M800,262 C815,255 830,252 845,247 M800,262 L850,262 M800,262 C815,269 830,272 845,277"/>
+    <path d="M800,300 C815,293 830,290 845,285 M800,300 L850,300 M800,300 C815,307 830,310 845,315"/>
+    <path d="M800,338 C815,331 830,328 845,323 M800,338 L850,338 M800,338 C815,345 830,348 845,353"/>
   </g>
   <text x="845" y="160" font-size="12" text-anchor="middle" fill="#333">tissues</text>
-  <text x="845" y="340" font-size="12" text-anchor="middle" fill="#333">tissues</text>
-  <line x1="30" y1="198" x2="870" y2="198" stroke="#ccc" stroke-width="1"/>
+  <text x="862" y="372" font-size="12" text-anchor="middle" fill="#333">tissues</text>
 </svg>

@@ -5,21 +5,22 @@
 
 ## Executive summary
 
-<p align="center"><img src="images/main_idea.svg" width="640" alt="Schematic comparing the elastic artery with the peripheral arterial heart hypothesis"><br><em>The central question in one picture. A: in standard physiology the artery stretches and recoils, returning energy the heart put in. B: Yanovsky proposed that a wave of smooth-muscle contraction travels outward and adds a push of its own.</em></p>
+<p align="center"><img src="images/main_idea.svg" width="640" alt="Schematic comparing the elastic artery with the peripheral arterial heart hypothesis"><br><em>The central question in one picture. A: in standard physiology the artery stretches and recoils, returning energy the heart put in. B: Yanovsky proposed that arterial muscle adds a push of its own. Revenko's refinement places this activity in the small distal arteries, in a region whose boundary moves toward the heart when pressure falls (Section 3.3).</em></p>
 
 - **The idea.** The "peripheral arterial heart" is the hypothesis that the smooth muscle of arteries and arterioles does more than set vessel diameter: it contracts in traveling waves and adds energy that pushes blood forward, helping the heart. The word *heart* names a function spread over many vessels, not a second organ.
 - **Who proposed it.** Vitalist physiologists around 1800 (Bichat and German *Naturphilosophie*) spoke of a contractile periphery. The clinical theory came from **Mikhail V. Yanovsky** (1854-1927) and his St Petersburg school, which worked on it from the 1890s and named it in papers of 1922-23. Parallel versions came from Woods Hutchinson (the "skin heart", 1897), Karl Hasebroek (1914) and Martin Mendelsohn (1928).
 - **Why it faded.** At the Tenth Congress of Soviet Physicians (Leningrad, 1928), Georgy Lang argued that accepted vessel functions (tone, constriction, distribution of blood) are not the same as a second pump, and the meeting agreed. Mainstream physiology then explained diastolic flow by passive elastic recoil (Frank's Windkessel) and local vessel behaviour by the myogenic response (Bayliss).
-- **What later experiments found.** Some animal work found arterial contractions timed to the cardiac pacemaker (1982). Other work found no matching change in aortic diameter (1985). Rapid aortic contractions can be evoked by electrical stimulation (2015). No study has measured net pumping work by arterial muscle in normal human circulation.
+- **What later experiments found.** Some animal work found arterial contractions timed to the cardiac pacemaker (1982). Other work found no matching change in aortic diameter (1985). Rapid aortic contractions can be evoked by electrical stimulation (2015). No study has measured net pumping work by arterial muscle in normal human circulation. Most of this work looked at the aorta at normal pressure, which may be the wrong place and the wrong condition to look.
 - **What modern physiology does support.** Arteries store and return energy, regulate resistance, sense stretch and shear, and show **vasomotion**: slow, sometimes traveling oscillations of tone that change local perfusion. Vasomotion is the closest modern relative of the old idea, but it runs on its own clock (about 0.1 Hz), not beat by beat.
+- **A modern revival.** Since 2017 S. V. Revenko's group in Moscow has recorded rat femoral and carotid arteries switching between a *passive* mode (widening with each pulse) and an *active* mode (narrowing with each pulse, with an electrical impulse). The active mode appears when blood pressure falls below about 13 mm Hg, or when a high-frequency alternating current passes through the artery. The group proposes that the peripheral heart is the set of small distal arteries working in this active mode: a "region of active pulsations" with a functional, not anatomical, boundary that grows when pressure falls (Section 3.3).
 - **Where the idea lives on.** Russian and Ukrainian cardiology still cites Yanovsky, reframed as the regulatory and adaptive reserve of the arterial bed. In Western usage "peripheral heart" usually means the **calf muscle pump**, which drives venous blood back *toward* the heart. Integrative physiologists (Furst, Guyton's tradition) argue that the periphery largely sets cardiac output, which is a different claim from arterial pumping.
-- **Open question.** Does arterial muscle add appreciable forward hydraulic work on each beat in humans? Settling it needs simultaneous measurement of local activation, pressure and flow, and a full energy balance over the same arterial segment (Section 5.3).
+- **Open question.** Do small distal arteries in active mode add appreciable forward hydraulic work, and how far does that region reach at normal and low pressure in humans? Settling it needs measurements of activation, pressure and flow in small arteries over a range of pressures, with a full energy balance (Section 5.3).
 
 ## 1. Terminology
 
 The phrase appears in three unrelated senses. Searches must keep them apart.
 
-1. **Arterial "peripheral heart"** (historical physiology). Muscular arteries and arterioles actively propel blood away from the heart. This is Yanovsky's *периферическое артериальное сердце* and the subject of this review [11,12].
+1. **Arterial "peripheral heart"** (historical physiology). Muscular arteries and arterioles actively propel blood away from the heart. This is Yanovsky's *периферическое артериальное сердце* and the subject of this review [11,12]. S. V. Revenko's group calls the active part of the arterial tree the **region of active pulsations** (*область активных пульсаций*), which they consider the precise term (Section 3.3).
 2. **Venous or skeletal-muscle "peripheral heart"** (modern clinical physiology). Contracting calf muscles compress deep veins whose valves prevent backflow, driving blood back *to* the heart [35]. N. I. Arinchin's theory of intramuscular "micropumps" belongs here too [19].
 3. **"Peripheral arterial heart disease"** (non-standard usage). Some reports use the phrase loosely for **peripheral arterial disease (PAD)**, the atherosclerotic narrowing of limb arteries. PAD affects over 200 million people worldwide and is covered by its own guidelines [38,39]. It is a disease category with no connection to the physiological hypothesis.
 
@@ -82,6 +83,7 @@ At the Tenth Congress of Soviet Physicians (Leningrad, 15-20 May 1928), N. A. Ku
 | 1928 | G. F. Lang | Tone and distribution are not propulsion | Prevailed at the congress |
 | 1955-1973 | A. Guyton | Peripheral control of cardiac output | Standard teaching |
 | 1974-1988 | N. I. Arinchin | Skeletal-muscle micropumps | Parallels the calf muscle pump; vibration mechanism specific to Eastern European literature |
+| 2017-2026 | S. V. Revenko and colleagues | Active and passive pulsation modes; peripheral heart as a region of active pulsations with a movable boundary | Shown in rat arteries; small-artery and propulsion evidence pending |
 
 ## 3. What later experiments measured
 
@@ -102,6 +104,30 @@ Most of this work concerns the aorta, a large elastic vessel. Yanovsky put the w
 
 <p align="center"><img src="images/windkessel.jpg" width="440" alt="Windkessel effect diagram"><br><em>The Windkessel analogy. Top: a fire pump's air chamber turns pulsed strokes into a steady jet. Bottom: elastic arteries do the same for the heart's ejection. Diagram by Kurzon.</em></p>
 
+### 3.3 Active and passive pulsation modes: Revenko's group (2017-2026)
+
+Since 2017 S. V. Revenko (Chazov National Medical Research Centre of Cardiology, Moscow), with I. A. Tarakanov and L. N. Tikhomirova (Institute of General Pathology and Pathophysiology), has studied arterial pulsation by a method they call *electroangiology*. Two silver chloride electrodes, 3-5 mm apart, rest on an exposed segment of the femoral or carotid artery of an anaesthetised rat. They record at once the artery's own electrical potential and its electrical impedance, which rises when the segment narrows. Blood pressure is measured in the matching artery on the other side.
+
+- **Two modes, 2018.** In the *passive* mode impedance moves opposite to pressure: the segment widens with each pulse, like an elastic tube. In the *active* mode impedance moves with pressure: the segment narrows on the pressure upstroke, and an electrical impulse of 100-200 µV and about 50 ms appears at the front of the pulse wave. Local tetrodotoxin, procaine or lidocaine abolished the impulse and returned the segment to the passive mode. The authors read the active mode as a myogenic (Ostroumov-Bayliss) response triggered by each pulse [40].
+- **Alternating current switches the mode, 2019.** The 100 kHz probe current used to measure impedance turned out to set the mode. At 0.2 mA the segment pulsed passively; at 2 mA it pulsed actively, with electrical impulses and an 11-fold median rise in the impedance swing (28 recordings). At 0.3-0.5 mA it entered an *intermediate* mode in which the diameter stayed nearly constant. The authors explain this by membrane hyperpolarisation through rectifying potassium channels, and point to diagnostic and physiotherapeutic uses [41]. Revenko adds that this explains the therapeutic effect of d'Arsonval high-frequency current, known since the early 20th century without an accepted mechanism (personal communication, 2026). That link has not yet been tested clinically.
+- **Variation between animals, 2021-2022.** Across 30 rats the passive and active swings correlated (r = 0.76), which the authors interpret as a vascular analogue of the Frank-Starling law [42]. Myocardial infarction, chest trauma and denervation of one hind leg changed these parameters; denervating one leg enlarged the swings in both legs [43].
+- **Low pressure turns the active mode on, 2023.** During acute blood loss in 14 rats, as pressure fell to a threshold of about 13 mm Hg (median), femoral and carotid arteries moved from passive to intermediate to active mode, narrowing with each systolic rise. After the heart stopped they showed autonomous rhythmic vasomotion [44].
+- **First human measurements, 2025-2026.** The group recorded bioimpedance and biopotentials non-invasively over the pelvic and perirenal lumbar regions in healthy men and in patients with hypertension. Fourier analysis gives indices of sympathetic and parasympathetic activity and of arterial pulsatile activity, and flagged patients whose hypertension was uncontrolled [46,47]. These are regional signals, not direct recordings of a peripheral heart.
+- **A related result, 2025.** Hind-limb denervation in rats with monocrotaline-induced pulmonary hypertension normalised right-ventricular pressure and lung weight and extended survival by 25% [45].
+
+From the blood-loss data the group built the **transarterial hypotensive transition** hypothesis: below a threshold pressure, large arteries behave like small arteries and arterioles, which normally work at 30-80 mm Hg. The peripheral heart is then defined as the functional unity of small arteries and arterioles in the crown of the arterial tree that pulse in active mode below a local threshold pressure. Its distal boundary sits at the terminal arterioles. Its proximal boundary moves with local pressure: toward the heart when systemic pressure falls, away from it when pressure rises. The hypothesis predicts a larger role in hypotension and a smaller one in hypertension, a positive feedback between pressure and peripheral resistance that could explain why antihypertensive doses are hard to set, the long-known emptiness of arteries after death, and a contribution to reactive hyperaemia [44].
+
+**Limits of the evidence so far.** Direct recordings come from femoral and carotid arteries of anaesthetised rats; the group itself lists small arteries and arterioles as the task of future studies [44]. Impedance stands in for diameter, and neither flow nor hydraulic energy has been measured, so propulsion is inferred rather than shown. The measuring current can itself switch the mode [41]. In normal large arteries the impedance swing is below 1% and has no essential effect on flow, which agrees with the claim that the peripheral heart is not found there [44]. All papers so far appear in one journal, and independent replication is still needed.
+
+### 3.4 Why earlier searches may have missed it
+
+Revenko's results offer an explanation for a century of mixed findings:
+
+1. **Wrong vessels.** Most experiments examined the aorta and other large arteries (Section 3.1), where at normal pressure the mode is passive.
+2. **Wrong conditions.** They worked at normal blood pressure. The active mode appears only below a threshold, which small distal arteries may reach routinely and large arteries only in deep hypotension.
+3. **Wrong kind of boundary.** Critics looked for an anatomical structure that could act as a pump. The proposed boundary is functional and moves with pressure.
+4. **Wrong signal.** Diameter alone, as in the 1985 negative result [26], cannot separate active from passive pulsation. The phase between pressure and diameter, together with the artery's electrical potential, can.
+
 ## 4. What modern physiology supports
 
 | Mechanism | What happens | What it explains |
@@ -111,6 +137,7 @@ Most of this work concerns the aorta, a large elastic vessel. Yanovsky put the w
 | Flow sensing | Shear stress on the endothelium usually triggers dilation | Matching of vessel calibre to flow [34] |
 | Vasomotion | Spontaneous oscillations of tone, sometimes traveling along vessels | Changes in local perfusion, independent of the heartbeat [28-31] |
 | Pulse-timed contraction | Fast wall activity linked to cardiac timing in some preparations | Disputed; its pumping contribution is unmeasured [24-27] |
+| Active pulsation mode | Artery segment narrows on each pressure upstroke, with an electrical impulse; appears at low pressure or under alternating current | Shown in rat femoral and carotid arteries; role in small arteries and in propulsion proposed [40-44] |
 
 ### 4.1 Vasomotion
 
@@ -126,7 +153,7 @@ Cheng and colleagues (2022) modelled how deformed arterial walls pass energy to 
 
 ### 5.1 Eastern European cardiology
 
-Yanovsky remains a reference point in Russian and Ukrainian cardiology. Shulenin and Obrezan (2005) and Obrezan and Shunkevich (2008) reread his theory through endothelial function, arterial stiffness and microcirculatory autoregulation, treating the "peripheral heart" as the regulatory capacity of the arterial bed [16,17]. Volnyagina (2021) gives the fullest history of his school [18]. Vakulenko and colleagues cite Yanovsky and Arinchin in their arterial oscillography work, which analyses pulse waves recorded during cuff compression and exercise tests [20].
+Yanovsky remains a reference point in Russian and Ukrainian cardiology. Shulenin and Obrezan (2005) and Obrezan and Shunkevich (2008) reread his theory through endothelial function, arterial stiffness and microcirculatory autoregulation, treating the "peripheral heart" as the regulatory capacity of the arterial bed [16,17]. Volnyagina (2021) gives the fullest history of his school [18]. Vakulenko and colleagues cite Yanovsky and Arinchin in their arterial oscillography work, which analyses pulse waves recorded during cuff compression and exercise tests [20]. The most active experimental line today is Revenko's group in Moscow (Section 3.3), which tests the hypothesis directly rather than reinterpreting it.
 
 ### 5.2 Heart-centred versus periphery-centred models
 
@@ -134,17 +161,17 @@ Branko Furst and José González-Alonso argue that a pure pressure-pump model st
 
 ### 5.3 A test for an extra pump
 
-A vessel that narrows while blood flows through it may be resisting flow, returning stored energy or actively propelling blood. Imaging alone cannot tell which. A decisive study would measure, in the same arterial segment:
+A vessel that narrows while blood flows through it may be resisting flow, returning stored energy or actively propelling blood. Imaging alone cannot tell which. Revenko's refined hypothesis says where and when to look: in small distal arteries and arterioles, across a range of local pressures, including pressures below the switching threshold. A decisive study would measure, in the same arterial segment:
 
 1. **Activation and timing.** Local smooth-muscle activation, diameter and pressure at several points. Does an activation wave travel, and does it follow local stretch, atrial timing or something else?
 2. **Energy balance.** Pressure and volume flow at both ends, integrated over whole beats (pressure x flow = hydraulic power), accounting for branches, kinetic energy, losses and changes in stored elastic energy.
 3. **Causal contribution.** Conditions with and without the rhythmic activation, matching mean tone, compliance and cardiac input. Does activation raise downstream hydraulic energy, or lower the cardiac work needed for the same flow?
 
-A small active contribution could hide under frictional losses. A burst of flow during recoil can occur with no muscle work at all. This protocol is a synthesis of the measurement problem, not a published procedure.
+If impedance is used to track diameter, the probe current should be kept low and reported, because the current itself can switch the artery into active mode [41]. A small active contribution could hide under frictional losses. A burst of flow during recoil can occur with no muscle work at all. This protocol is a synthesis of the measurement problem, not a published procedure.
 
 ## 6. Conclusion
 
-Yanovsky's most useful distinction was between **distributing** blood and **propelling** it. Modern work confirms that the arterial wall senses force, adjusts resistance and can organise traveling contractions. What remains unproven is that these contractions add appreciable forward work on the time scale of the human heartbeat. That is the claim to check whenever a paper invokes the "peripheral arterial heart".
+Yanovsky's most useful distinction was between **distributing** blood and **propelling** it. Modern work confirms that the arterial wall senses force, adjusts resistance and can organise traveling contractions. Revenko's experiments add that an artery can switch from passive to active pulsation, beat by beat, when pressure is low. They suggest why a century of searching came up short: it looked at large arteries at normal pressure, where the active mode is absent. What remains to be shown is that small distal arteries in active mode add appreciable forward work in the living human circulation. That is the claim to check whenever a paper invokes the "peripheral arterial heart".
 
 ## Image credits
 
@@ -156,7 +183,7 @@ The schematic in the executive summary was drawn for this review. All other imag
 
 ## References
 
-*Notes on sources.* This is a selective narrative review, not a systematic one. Yanovsky's 1922-23 papers [11,12] were checked only against a later bibliography; their interpretation relies mainly on [18], and the 1928 congress account on [15]. The 1908 monograph [9], Hutchinson [5], Mendelsohn [14] and the Obrezan papers [16,17] come from secondary citations and were not checked against originals. English renderings of Russian titles are descriptive.
+*Notes on sources.* This is a selective narrative review, not a systematic one. Yanovsky's 1922-23 papers [11,12] were checked only against a later bibliography; their interpretation relies mainly on [18], and the 1928 congress account on [15]. The 1908 monograph [9], Hutchinson [5], Mendelsohn [14] and the Obrezan papers [16,17] come from secondary citations and were not checked against originals. English renderings of Russian titles are descriptive. The Revenko group papers [40-47] were read from the authors' English versions.
 
 ### Historical sources
 
@@ -208,6 +235,21 @@ The schematic in the executive summary was drawn for this review. All other imag
 
 38. Gornik HL, et al. 2024 ACC/AHA multisociety guideline for the management of lower extremity peripheral artery disease. *Journal of the American College of Cardiology*. 2024, 83, 2497-2604.
 39. Criqui MH, Aboyans V. Epidemiology of peripheral artery disease. *Circulation Research*. 2015, 116, 1509-1526.
+
+### Revenko group: active and passive arterial pulsation
+
+All published in *Bulletin of Experimental Biology and Medicine* (English translation of *Бюллетень экспериментальной биологии и медицины*).
+
+40. Revenko SV, Tikhomirova LN, Nesterov AV, Tarakanov IA. [Bimodal electrical properties of rat major artery segment in situ](https://doi.org/10.1007/s10517-018-4062-5). 2018, 164(6), 701-706.
+41. Revenko SV, Tikhomirova LN, Gavrilov IYu, Tarakanov IA. [Effect of alternating electric current on pulsation mode of rat major arteries in situ](https://doi.org/10.1007/s10517-019-04515-y). 2019, 167(3), 305-310.
+42. Tarakanov IA, Tikhomirova LN, Gavrilov IYu, Revenko SV. [Relationship between passive and active pulsations of rat artery as vascular extension of Frank-Starling law](https://doi.org/10.1007/s10517-021-05140-4). 2021, 170(6), 719-723.
+43. Tikhomirova LN, Karpova MN, Klishina NYu, et al. [Chronic effects of modeled myocardial infarction, thoracic trauma, and denervation of hind limb on rheographic parameters of rat femoral arteries in situ](https://doi.org/10.1007/s10517-022-05539-7). 2022, 173(3), 306-311.
+44. Revenko SV, Tikhomirova LN, Gavrilov IYu, Egorov YuV, Popov EG, Tarakanov IA. [Pulsatile features of major arteries in rats during hypotension caused by acute blood loss](https://doi.org/10.1007/s10517-024-05981-9). 2023, 176(2), 126-132.
+45. Revenko SV, Tarakanov IA, Tikhomirova LN, et al. [Effect of hindlimb denervation on survival rate and circulation and respiration systems in monocrotaline rat model of pulmonary arterial hypertension](https://doi.org/10.1007/s10517-026-06541-z). 2025, 179(5), 644-649.
+46. Makarov AD, Gavrilov IYu, Limonov EV, Popov EE, Danilov NM, Revenko SV. [Harmonic analysis of electrical activity in pelvic and lumbar regions of healthy men](https://doi.org/10.1007/s10517-025-06435-6). 2025, 179(1).
+47. Makarov AD, Prosvirnin AV, Danilov NM, et al. [Harmonic analysis of electrical activity of the autonomic nervous system in dorsal perirenal lumbar regions in healthy volunteers and patients with arterial hypertension](https://doi.org/10.1007/s10517-026-06756-0). 2026, 181(2), 235-244.
+
+Personal communication: S. V. Revenko, December 2026 (the term "region of active pulsations"; the d'Arsonval explanation).
 
 ### Wikipedia articles
 
